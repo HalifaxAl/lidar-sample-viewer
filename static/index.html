@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Analysis Report — Dalhousie University</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/print.css" media="print">
+</head>
+<body>
+    <div class="page">
+        <header class="masthead">
+            <div class="crest" aria-hidden="true">DAL</div>
+            <div class="masthead-text">
+                <div class="institution" id="institution">Dalhousie University</div>
+                <div class="department" id="department">Department of Cosmic Ray Isotope Sciences</div>
+            </div>
+        </header>
+
+        <div class="rule"></div>
+
+        <section class="title-block">
+            <h1>Sample Analysis Report</h1>
+            <div class="subtitle">LiDAR Sampling Programme</div>
+        </section>
+
+        <div id="error" class="error" hidden></div>
+
+        <section class="metadata" id="metadata-panel" hidden>
+            <h2>Sample Metadata</h2>
+            <dl id="metadata-list"></dl>
+        </section>
+
+        <section class="measurements">
+            <h2>Measurements</h2>
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th class="col-num">#</th>
+                        <th class="col-name">Measurement</th>
+                        <th class="col-value">Value</th>
+                        <th class="col-units">Units</th>
+                        <th class="col-notes">Notes</th>
+                    </tr>
+                </thead>
+                <tbody id="data-rows"></tbody>
+            </table>
+        </section>
+
+        <section class="actions no-print">
+            <button id="download-btn" type="button">Download text</button>
+            <button id="print-btn" type="button">Print</button>
+        </section>
+
+        <footer class="report-footer">
+            <div id="footer-attribution">Dalhousie University · Department of Cosmic Ray Isotope Sciences</div>
+            <div id="footer-timestamp"></div>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

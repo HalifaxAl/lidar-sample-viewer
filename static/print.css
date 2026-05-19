@@ -1,0 +1,33 @@
+@page { margin: 1.6cm; }
+
+body { background: #fff !important; }
+
+.page {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+}
+
+.no-print { display: none !important; }
+
+thead th {
+    background: #000 !important;
+    color: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+tbody tr:nth-child(even) td { background: transparent !important; }
+
+.rule {
+    background: #000 !important;
+    height: 2px !important;
+}
+
+.crest {
+    border: 1px solid #000;
+    background: #fff !important;
+    color: #000 !important;
+}

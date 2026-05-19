@@ -1,0 +1,193 @@
+:root {
+    --dal-black: #000000;
+    --dal-gold: #FFC72C;
+    --ink: #1a1a1a;
+    --ink-soft: #555;
+    --rule: #d4d4d4;
+    --bg: #fafaf7;
+    --panel: #ffffff;
+    --serif: Georgia, "Cambria", "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.page {
+    background: var(--panel);
+    max-width: min(960px, 94vw);
+    margin: 2rem auto;
+    padding: 2.5rem 3rem 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.04);
+    border-radius: 4px;
+}
+
+.masthead {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.crest {
+    width: 64px;
+    height: 64px;
+    background: var(--dal-black);
+    color: var(--dal-gold);
+    font-family: var(--serif);
+    font-weight: bold;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    letter-spacing: 0.05em;
+}
+
+.masthead-text { line-height: 1.25; }
+
+.institution {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--dal-black);
+}
+
+.department {
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    letter-spacing: 0.02em;
+}
+
+.rule {
+    height: 4px;
+    background: linear-gradient(to right, var(--dal-black) 0 70%, var(--dal-gold) 70% 100%);
+    margin: 1.5rem 0 2rem;
+}
+
+.title-block { margin-bottom: 2rem; }
+
+.title-block h1 {
+    font-family: var(--serif);
+    font-size: 2rem;
+    margin: 0 0 0.25rem 0;
+    color: var(--dal-black);
+}
+
+.subtitle {
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    color: var(--dal-black);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 0.4rem;
+    margin: 2rem 0 1rem;
+}
+
+.metadata dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: 1.5rem;
+    row-gap: 0.4rem;
+    margin: 0;
+}
+
+.metadata dt {
+    font-weight: 600;
+    color: var(--ink-soft);
+}
+
+.metadata dd { margin: 0; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+thead th {
+    text-align: left;
+    background: var(--dal-black);
+    color: var(--dal-gold);
+    font-family: var(--sans);
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.6rem 0.75rem;
+}
+
+tbody td {
+    padding: 0.55rem 0.75rem;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+}
+
+tbody tr:nth-child(even) td { background: rgba(0,0,0,0.02); }
+
+.col-num { width: 3rem; text-align: right; }
+.col-value { text-align: right; font-variant-numeric: tabular-nums; }
+.col-units { width: 7rem; color: var(--ink-soft); }
+.col-notes { color: var(--ink-soft); font-size: 0.9rem; }
+
+.actions {
+    display: flex;
+    gap: 0.75rem;
+    margin: 1.5rem 0 2rem;
+}
+
+button {
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--dal-black);
+    background: var(--dal-black);
+    color: var(--dal-gold);
+    border-radius: 2px;
+    cursor: pointer;
+    letter-spacing: 0.03em;
+}
+
+button:hover { background: #222; }
+
+button + button {
+    background: var(--panel);
+    color: var(--dal-black);
+}
+
+button + button:hover { background: var(--dal-gold); }
+
+.report-footer {
+    border-top: 1px solid var(--rule);
+    padding-top: 0.8rem;
+    color: var(--ink-soft);
+    font-size: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.error {
+    background: #fdecea;
+    border: 1px solid #f5c6cb;
+    color: #842029;
+    padding: 0.75rem 1rem;
+    border-radius: 2px;
+    margin-bottom: 1rem;
+}
